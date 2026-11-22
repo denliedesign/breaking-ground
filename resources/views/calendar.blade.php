@@ -20,7 +20,7 @@
             <div class="d-flex align-items-center justify-content-center my-4">
                 <!-- Download Button -->
                 <div>
-                    <a href="{{ asset('/images/2026-2027.pdf') }}" download class="btn text-white mx-2 btn-red">
+                    <a href="{{ asset('/images/11-22-26-calendar.pdf') }}" download class="btn text-white mx-2 btn-red">
                         Download
                     </a>
                 </div>
@@ -30,7 +30,7 @@
                 </div>
             </div>
             <div>
-                <img src="/images/2026-2027.jpg" alt="" class="img-fluid">
+                <img src="/images/11-22-26-calendar.jpg" alt="" class="img-fluid">
             </div>
 
 {{--            <div class="row">--}}
