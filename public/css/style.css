@@ -34,33 +34,31 @@ h1, h2, h3, h4, h5, h6 {
     text-decoration: underline;
 }
 
-#testimonial-bg-wrap {
-    height: 390px;
-}
-
 #testimonial-bg {
-    background-image: url("/images/testimonial-bg.jpg");
-    height: 100%;
-    width: 100%;
-    background-attachment: fixed;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    position: relative;
+    background: url("/images/testimonial-bg.jpg") center / cover no-repeat fixed;
+    font-family: 'Montserrat', serif;
 }
 
 #carousel-testimonial-wrap {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    height: 100%;
+    min-height: 390px;
     width: 95%;
+    margin: auto;
     background: rgba(255, 255, 255, 0.75);
 }
 
 #carouselTestimonial {
-    height: 100%;
+    min-height: 310px;
+}
+
+@media (max-width: 767.98px) {
+    #carouselTestimonial img {
+        height: 60px;
+        width: auto;
+    }
+
+    #carouselTestimonial blockquote {
+        font-size: 0.875rem;
+    }
 }
 
 #parties-form {

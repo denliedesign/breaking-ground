@@ -78,6 +78,7 @@
     @include('top-nav')
     @include('nav')
     @yield('content')
+    @include('community-reviews')
     @include('testimonials')
     @include('footer')
 {{--    <chat-widget--}}
